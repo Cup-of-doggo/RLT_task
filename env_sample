@@ -1,0 +1,5 @@
+BOT_TOKEN=ur tg bot_token
+
+DATABASE_DSN=postgresql://user:password@localhost:5432/dbname
+
+LLM_API_KEY=ur api_key
